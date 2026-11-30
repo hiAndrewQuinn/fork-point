@@ -1,6 +1,9 @@
 # fork-point
 
-Surgical error repair for second-language (L2) output using **incremental prefix survivability**.
+Surgical error repair for second-language (L2) output using **incremental prefix survivability**. 
+
+<img width="952" height="623" alt="image" src="https://github.com/user-attachments/assets/a2b9c4b0-d4be-4a69-a127-9f697aba2009" />
+
 
 ## Install
 

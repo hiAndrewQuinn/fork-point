@@ -27,7 +27,9 @@ When you write a sentence in a second language and make an early inflection, par
 
 1. **Stops at the first failing boundary** (the fork point).
 2. **Masks all downstream cascade errors** with `...` so you aren't distracted by secondary fallout.
-3. **Rewinds you to that exact prefix** and asks you to type the full corrected sentence from scratch (or supports optional situational/register context and Dialogue Mode).
+3. **Rewinds you to that exact prefix** and asks you to type the full corrected sentence from scratch.
+
+You can also include an optional **`Context:`** line to specify register (e.g., *kirjakieli* vs. *puhekieli*), situational/aspectual framing, or **Dialogue Mode** (which lets harmless form slips pass and only forks when meaning or pragmatics breaks). When no context is given, ambiguous forms survive if they work under at least one plausible reading.
 
 ## Before / After Example
 
@@ -46,6 +48,19 @@ If your attempt also had mistakes *after* the fork point (e.g., `Yo soy cansada 
 - `Yo` ✅ `soy` ❌ `...`
 - **Fork point:** Temporary states like "tired" use *estar* rather than *ser*. Replace `soy` with **`estoy`**.
 - **Rebuild from the fork point:** `Yo estoy...` — type the full sentence again!
+
+### Using the Optional `Context:` Field (Japanese)
+
+Without context, `私は冷たいです。` (*Watashi wa tsumetai desu.*) is grammatically valid ("I am an emotionally cold person" or "cold to the touch"). Adding `Context:` pins down the intended situation so `/fork-point` catches the lexical/pragmatic fork immediately:
+
+**Context:** I am standing in a field in February without a jacket (not describing an emotionally cold personality).  
+**Intended (EN):** "I am cold."  
+**Attempt (JA):** `私は冷たいです。`
+
+**`/fork-point` feedback:**
+- `私は` ✅ `冷たい` ❌ `...`
+- **Fork point:** Given the context (freezing outdoors), *tsumetai* (`冷たい`) means cold to the touch or emotionally aloof. For feeling cold in chilly air, use **`寒い`** (*samui*).
+- **Rebuild from the fork point:** `私は寒い...` — type the full sentence again!
 
 ## License
 

@@ -62,6 +62,20 @@ Without context, `私は冷たいです。` (*Watashi wa tsumetai desu.*) is gra
 - **Fork point:** Given the context (freezing outdoors), *tsumetai* (`冷たい`) means cold to the touch or emotionally aloof. For feeling cold in chilly air, use **`寒い`** (*samui*).
 - **Rebuild from the fork point:** `私は寒い...` — type the full sentence again!
 
+<details>
+<summary><strong>Why it works (SLA & psycholinguistic grounding)</strong></summary>
+
+Every constraint in [`SKILL.md`](skills/fork-point/SKILL.md) maps to a specific finding in Second Language Acquisition and incremental sentence processing:
+
+| Skill Mechanism | SLA / Psycholinguistic Principle | What It Prevents |
+| :--- | :--- | :--- |
+| **Left-to-right prefix check** | **Incremental & Predictive Processing** (Levelt; Pickering & Garrod) | Treating root case-frame commitments as isolated word swaps |
+| **Stop at first `❌` + mask `...`** | **Noticing Hypothesis** (Schmidt) & **Focused WCF** (Ellis; Sweller) | Working-memory overload from downstream agreement cascades |
+| **Rewind & retype from scratch** | **Skill Acquisition Theory / ACT-R** (DeKeyser; Anderson) | Patching single words mid-string instead of proceduralizing clean sequences |
+| **Optional `Context` & Dialogue Mode** | **Focus on Form vs. Focus on Forms** (Long; Swain) & **Functional SLA** (Bardovi-Harlig; Klein & Perdue) | False-positive aspect/register flags and conversational flow breakdown |
+
+</details>
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

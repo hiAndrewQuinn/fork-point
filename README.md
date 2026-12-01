@@ -23,11 +23,11 @@ When you write a sentence in a second language and make an early inflection, par
 
 `/fork-point` evaluates your L2 attempt left-to-right, unit by unit (words for space-delimited languages; morphemes, particles, or *bunsetsu* for agglutinative/unspaced languages), asking at every boundary:
 
-> *"Can a native speaker continue from this exact prefix to express the intended L1 meaning naturally and idiomatically, without syntactic contortion?"*
+> *"Given any provided context, can a native speaker continue from this exact prefix to express the intended meaning naturally and idiomatically, without syntactic contortion or unintended pragmatic shift?"*
 
 1. **Stops at the first failing boundary** (the fork point).
 2. **Masks all downstream cascade errors** with `...` so you aren't distracted by secondary fallout.
-3. **Rewinds you to that exact prefix** and asks you to type the full corrected sentence from scratch.
+3. **Rewinds you to that exact prefix** and asks you to type the full corrected sentence from scratch (or supports optional situational/register context and Dialogue Mode).
 
 ## Before / After Example
 
